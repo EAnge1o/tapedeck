@@ -1,0 +1,48 @@
+name: 🐛 Bug report
+description: Something doesn't work as expected
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description, including what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: The smallest script or command sequence that shows the bug.
+      placeholder: |
+        python examples/demo_agent.py --mode record --scenario stable
+        python examples/demo_agent.py --mode replay
+        python -m tapedeck diff demo-stable demo-drift
+    validations:
+      required: true
+  - type: dropdown
+    id: command
+    attributes:
+      label: Which part?
+      options:
+        - record (RecordingTape)
+        - replay (ReplayingTape)
+        - diff
+        - ls / report
+        - pytest plugin
+        - adapters (OpenAI / Anthropic)
+        - redact / costs
+        - other / not sure
+  - type: input
+    id: version
+    attributes:
+      label: tapedeck version
+      description: Output of `tapedeck --version`.
+      placeholder: "tapedeck 0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python & OS
+      placeholder: "Python 3.12, macOS 15"
