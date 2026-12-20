@@ -1,0 +1,12 @@
+{
+  "release-type": "python",
+  "include-component-in-tag": false,
+  "packages": {
+    ".": {
+      "package-name": "tapedeck-llm",
+      "extra-files": [
+        { "type": "generic", "path": "tapedeck/__init__.py" }
+      ]
+    }
+  }
+}

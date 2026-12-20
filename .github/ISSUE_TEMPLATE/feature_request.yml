@@ -1,0 +1,33 @@
+name: ✨ Feature request
+description: Suggest an idea for tapedeck
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what's missing?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: The API or CLI UX you'd expect.
+      placeholder: |
+        with RecordingTape("run-1") as tape:
+            ...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Workarounds, or how other tools solve this.
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Project constraints
+      options:
+        - label: This can be done with the standard library only (no runtime dependencies)
+          required: false
